@@ -1,3 +1,7 @@
+> **Unofficial fork.** This project is unofficial and independent. It is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
+>
+> It exists only to send fixes to the official repository, [cig-oss/starcitizen-sdk](https://github.com/cig-oss/starcitizen-sdk). Use that one.
+
 # Star Citizen SDK
 
 The Star Citizen SDK contains tools and schemas to build applications
